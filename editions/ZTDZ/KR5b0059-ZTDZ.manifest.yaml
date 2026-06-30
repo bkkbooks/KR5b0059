@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0059/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5b0059/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上洞玄靈寶天尊說濟苦經
+  date: '2015-08-28 23:48:07.845155'
+  source:
+    repository: kanripo
+    path: KR5b0059
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0059_000-ZTDZ.yaml, hash: 'sha256:372e37f5e5fabb83f1e190c2b431580f4fb1953b9d4309a5009ba98e705ca072'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0059_000-ZTDZ.markers.yaml, hash: 'sha256:7ef31675a24c1d9164352136f82b5f193f5e8e68e7b73a2fadcd1dd3fce87491'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0059_SJB_000-060284c
+    span:
+    - body
+    - 0
+    - 784
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:f39e4894d8ab6dba8dbc61bf2e3e3ebe0c1bb0ce6d32f885d4a0d5190fecbea3
